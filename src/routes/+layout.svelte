@@ -9,7 +9,11 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="navbar bg-base-100 shadow-sm">
-	<button class="btn btn-ghost text-xl">daisyUI</button>
+<div class="flex flex-col h-full w-full">
+	<div class="navbar bg-base-100 shadow-md">
+		<button class="btn btn-ghost text-xl">daisyUI</button>
+	</div>
+	<div class="grow">
+		{@render children()}
+	</div>
 </div>
-{@render children()}

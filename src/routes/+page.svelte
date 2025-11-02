@@ -1,2 +1,11 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script>
+	import Sidebar from './Sidebar.svelte';
+  import ThreeScene from './ThreeScene.svelte';
+</script>
+
+<div class="w-full h-full flex flex-row">
+	<div class="grow">
+    <ThreeScene/>
+  </div>
+	<Sidebar/>
+</div>
