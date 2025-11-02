@@ -23,6 +23,15 @@ const config = {
   tabWidth: 2,
   useTabs: false,
   embeddedLanguageFormatting: 'auto',
+  plugins: ['prettier-plugin-svelte'],
+  overrides: [
+    {
+      files: '*.svelte',
+      options: {
+        parser: 'svelte',
+      },
+    },
+  ],
 };
 
 export default config;
