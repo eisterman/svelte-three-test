@@ -38,6 +38,7 @@
     "vite": "^7.1.10"
   },
   "dependencies": {
+    "compute-rhino3d": "0.13.0-beta",
     "three": "^0.181.0"
   }
 }
